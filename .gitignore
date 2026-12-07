@@ -1,0 +1,31 @@
+node_modules/
+dist/
+shots/
+/.manus-webdev/preview-identity.json
+# Assets restored from assets.lock.json
+/assets/models/infected-student.glb
+/assets/models/survivor-student.glb
+/assets/references/survivor-student.png
+/assets/references/zombie-student.png
+# Assets restored from assets.lock.json
+/assets/audio/action-whoosh.mp3
+/assets/audio/broadcast-lure.mp3
+/assets/audio/item-pickup.mp3
+/assets/audio/melee-impact.mp3
+/assets/audio/pistol-shot.mp3
+/assets/audio/player-hit.mp3
+/assets/audio/rescue-radio.mp3
+/assets/audio/school-ambient.mp3
+/assets/audio/zombie-stinger.mp3
+/assets/models/infected-student-rig.glb
+/assets/models/infected-student-walk.glb
+/assets/models/survivor-student-idle.glb
+/assets/models/survivor-student-rig.glb
+# Assets restored from assets.lock.json
+/assets/share/favicon.png
+/assets/share/og-ai.png
+/assets/share/og.png
+
+# Standalone export copies (regenerate with pnpm build:standalone)
+/public/assets/
+/dist-standalone/

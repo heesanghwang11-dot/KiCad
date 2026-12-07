@@ -1,0 +1,164 @@
+{
+  "version": 2,
+  "groups": {
+    "audio": {
+      "name": "Audio",
+      "order": 30
+    },
+    "models": {
+      "name": "Models",
+      "order": 10
+    },
+    "references": {
+      "name": "References",
+      "order": 20
+    },
+    "share": {
+      "name": "Share",
+      "order": 40
+    }
+  },
+  "bundles": {},
+  "assets": {
+    "assets/audio/action-whoosh.mp3": {
+      "path": "/manus-storage/public/game/sha256/d0e2c2197ecbb02a134d0d5422f0c07dfed70001ec087fc2e7991378d83f07f5.mp3",
+      "sha256": "sha256:d0e2c2197ecbb02a134d0d5422f0c07dfed70001ec087fc2e7991378d83f07f5",
+      "size": 11327,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/broadcast-lure.mp3": {
+      "path": "/manus-storage/public/game/sha256/df72418e71518fb2fae85c184c1e52fbc76039a3b49832b8e8b2095083ad93c7.mp3",
+      "sha256": "sha256:df72418e71518fb2fae85c184c1e52fbc76039a3b49832b8e8b2095083ad93c7",
+      "size": 33061,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/item-pickup.mp3": {
+      "path": "/manus-storage/public/game/sha256/91f70dc40d7878e4456f4857dbfc570508ec8d9e430bdadb60bf13e6d1759f4d.mp3",
+      "sha256": "sha256:91f70dc40d7878e4456f4857dbfc570508ec8d9e430bdadb60bf13e6d1759f4d",
+      "size": 12163,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/melee-impact.mp3": {
+      "path": "/manus-storage/public/game/sha256/69a23467f010a43ea5c5307632f7138321a45cdf6e07ed471e81dcf9a0a30f35.mp3",
+      "sha256": "sha256:69a23467f010a43ea5c5307632f7138321a45cdf6e07ed471e81dcf9a0a30f35",
+      "size": 17179,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/pistol-shot.mp3": {
+      "path": "/manus-storage/public/game/sha256/6d99a8911442205f8f3c7e0e39dd34c1e82f7e9dbd5d1c17ad80349bc1bedba5.mp3",
+      "sha256": "sha256:6d99a8911442205f8f3c7e0e39dd34c1e82f7e9dbd5d1c17ad80349bc1bedba5",
+      "size": 21358,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/player-hit.mp3": {
+      "path": "/manus-storage/public/game/sha256/5c9e0a9b271a5170ef8b22f6beaef67e11b5dbadaffac65cc316032e66f2740e.mp3",
+      "sha256": "sha256:5c9e0a9b271a5170ef8b22f6beaef67e11b5dbadaffac65cc316032e66f2740e",
+      "size": 13835,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/rescue-radio.mp3": {
+      "path": "/manus-storage/public/game/sha256/d2c99295b368e5d7483854684e85c35ac5675d51ec1b0e95703c2618ab787183.mp3",
+      "sha256": "sha256:d2c99295b368e5d7483854684e85c35ac5675d51ec1b0e95703c2618ab787183",
+      "size": 18433,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/school-ambient.mp3": {
+      "path": "/manus-storage/public/game/sha256/893ac285205c6d1a6aff65af2bdf8d96ddb529ff72fa3e0722ff4d42251effc7.mp3",
+      "sha256": "sha256:893ac285205c6d1a6aff65af2bdf8d96ddb529ff72fa3e0722ff4d42251effc7",
+      "size": 3775619,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/audio/zombie-stinger.mp3": {
+      "path": "/manus-storage/public/game/sha256/9846b53e5f276bf569d55c6c0bad5026b16bf6aebe0c6f2404dea923238b3acd.mp3",
+      "sha256": "sha256:9846b53e5f276bf569d55c6c0bad5026b16bf6aebe0c6f2404dea923238b3acd",
+      "size": 33061,
+      "assetType": "audio",
+      "groupId": "audio"
+    },
+    "assets/models/infected-student-rig.glb": {
+      "path": "/manus-storage/public/game/sha256/34424544599227a3ed479175543354bde9ce6e61c99a50b12eea3c48a52234cd.glb",
+      "sha256": "sha256:34424544599227a3ed479175543354bde9ce6e61c99a50b12eea3c48a52234cd",
+      "size": 3500580,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/infected-student-walk.glb": {
+      "path": "/manus-storage/public/game/sha256/375ffb2db72f8ebc386cc6a649266c6369b4c378832cdbb14cb81c381549cc0f.glb",
+      "sha256": "sha256:375ffb2db72f8ebc386cc6a649266c6369b4c378832cdbb14cb81c381549cc0f",
+      "size": 3557140,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/infected-student.glb": {
+      "path": "/manus-storage/public/game/sha256/bbf10fdb53a109f3450c08f999d4ba30d5e72e7d7265f127ae0f71be31e183a1.glb",
+      "sha256": "sha256:bbf10fdb53a109f3450c08f999d4ba30d5e72e7d7265f127ae0f71be31e183a1",
+      "size": 3359460,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/survivor-student-idle.glb": {
+      "path": "/manus-storage/public/game/sha256/b3ff9cb35342ea5733746abe9df89bebb4674d024c38c526ef5ea8e28683f0ba.glb",
+      "sha256": "sha256:b3ff9cb35342ea5733746abe9df89bebb4674d024c38c526ef5ea8e28683f0ba",
+      "size": 2989052,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/survivor-student-rig.glb": {
+      "path": "/manus-storage/public/game/sha256/3ed9dd83957c3d33db220daf071b65da1f8109ff3ec0b08b443d0788a398daae.glb",
+      "sha256": "sha256:3ed9dd83957c3d33db220daf071b65da1f8109ff3ec0b08b443d0788a398daae",
+      "size": 2790268,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/models/survivor-student.glb": {
+      "path": "/manus-storage/public/game/sha256/017c6e65688ca585bd4e0d66fd7bc4a1e74d906d25c54ee236dc74ccb726672c.glb",
+      "sha256": "sha256:017c6e65688ca585bd4e0d66fd7bc4a1e74d906d25c54ee236dc74ccb726672c",
+      "size": 2732128,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/references/survivor-student.png": {
+      "path": "/manus-storage/public/game/sha256/1f2a572ce3fe37509da3d1e0d015339e4f6d42d8c880aba7473b83c59984d0ee.png",
+      "sha256": "sha256:1f2a572ce3fe37509da3d1e0d015339e4f6d42d8c880aba7473b83c59984d0ee",
+      "size": 3812760,
+      "assetType": "image",
+      "groupId": "references"
+    },
+    "assets/references/zombie-student.png": {
+      "path": "/manus-storage/public/game/sha256/c2062a2c410ecda08cfbb135381f5a7136ebcd8804f6d1ffaf385ccec704619d.png",
+      "sha256": "sha256:c2062a2c410ecda08cfbb135381f5a7136ebcd8804f6d1ffaf385ccec704619d",
+      "size": 3846603,
+      "assetType": "image",
+      "groupId": "references"
+    },
+    "assets/share/favicon.png": {
+      "path": "/manus-storage/public/game/sha256/acbcbbbba8e51a8a21a06647d942aef7abe1b7344a8a794794c6b25331e0681f.png",
+      "sha256": "sha256:acbcbbbba8e51a8a21a06647d942aef7abe1b7344a8a794794c6b25331e0681f",
+      "size": 13716,
+      "assetType": "image",
+      "groupId": "share"
+    },
+    "assets/share/og-ai.png": {
+      "path": "/manus-storage/public/game/sha256/0bb7ee129aafe39e23f3be5ffb781f2ffc9add33246809cbfb5f356f308b1945.png",
+      "sha256": "sha256:0bb7ee129aafe39e23f3be5ffb781f2ffc9add33246809cbfb5f356f308b1945",
+      "size": 6042333,
+      "assetType": "image",
+      "groupId": "share"
+    },
+    "assets/share/og.png": {
+      "path": "/manus-storage/public/game/sha256/77602f111ce4e04e24a8935cfe40ac02f09c372f0cafb6982097ce5fbec598f8.png",
+      "sha256": "sha256:77602f111ce4e04e24a8935cfe40ac02f09c372f0cafb6982097ce5fbec598f8",
+      "size": 1026715,
+      "assetType": "image",
+      "groupId": "share"
+    }
+  }
+}
